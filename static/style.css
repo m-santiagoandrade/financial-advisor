@@ -1,3 +1,7 @@
+    * {
+    box-sizing: border-box;
+}
+    
     body{
         color: #1F2937;
         background-color: #F4F7F9;
@@ -17,11 +21,11 @@
     .principal{
         color: black;
         background-color: #DFF3E4;
-        display: inline-block;
         border: 5px double #16875D;
         text-align: center;
         display: block;
-        width: fit-content;
+        width: 1000px;
+        max-width: 100%;
         margin: 0 auto;
     }
     .button{
@@ -33,7 +37,8 @@
         border-top-color: #16875D;
         display:inline-block;
         padding: 5px 7px;
-        width: 200px;
+        width: 100%;
+        max-width: 200px;
         border: 10px solid #16875D;
         box-shadow: -6px 6px 5px black;
 
