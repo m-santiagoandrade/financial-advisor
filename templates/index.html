@@ -5,14 +5,17 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 
 <title>Asesor Financiero</title>
-<link rel="stylesheet" href="/static/style.css">
+
+<script defer src="https://cloud.umami.is/script.js" data-website-id="9bac3883-f8c1-4c35-9b39-dc64ceb26858"></script>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
 
 </head>
 <body>
-<div class="principal">
+<main class="container">
+
 <h1>Calculadora de Fecha de Corte</h1>
 <h3>En esta calculadora, al ingresar la fecha de corte de tu tarjeta de crédito, te diremos cuál es el mejor momento para realizar tus compras y aprovechar al máximo tu dinero.</h3>
-</div>
+
 <form method="POST" action="/result">
 <br><br>
 
@@ -23,12 +26,15 @@
 <input name="grace"><br><br>
 <p>Puedes encontrar tu fecha de corte en tu estado de cuenta mensual o en la app de tu banco.</p>
 <br><br>
-<p class="button"><button type="submit">Confirmar</button></p>
+<button type="submit">Confirmar</button>
 <br><br>
 
-<p class="links"><a href="/">Haz clic para volver</a></p>
+<a href="/" role="button">Haz clic para volver</a>
 </form>
 
+
+</main>
 </body>
 
 </html>
+
