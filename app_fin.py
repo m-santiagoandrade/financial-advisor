@@ -22,10 +22,17 @@ def format_date(date):
     return f"{date.day} de {months[month]} de {date.year}"
 
 def mistakes(route):
-        return f'No es posible calcular tu meta con los datos ingresados. Algunos valores son negativos o no son compatibles con tu situación financiera. Por favor, revisa tus ingresos, gastos y el monto de tu meta e inténtalo de nuevo.. <a href="{route}"> Presiona para volver </a>'
+        return f'No es posible calcular tu meta con los datos ingresados. Algunos valores son negativos o no son compatibles con tu situación financiera. Por favor, revisa tus ingresos, gastos y el monto de tu meta e inténtalo de nuevo. <a href="{route}"> Presiona para volver </a>'
 @app.route("/cutoff")
 def start():
     return render_template("index.html")
+
+
+
+@app.route("/rate")
+def monitor():
+     return render_template("exchange_rate.html")
+     
 
 @app.route("/result", methods=["POST"])
 def answers():
@@ -102,10 +109,4 @@ def description(time_to_afford, amount_to_save, spendable_money, years_to_afford
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=8080)
 
-
-     
-
-            
-if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=8080)
 
