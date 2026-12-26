@@ -4,14 +4,19 @@
     <title>
     Resultados del planificador
     </title>
-<link rel="stylesheet" href="/static/style.css">
+<!link rel="stylesheet" href="/static/style.css">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<script defer src="https://cloud.umami.is/script.js" data-website-id="9bac3883-f8c1-4c35-9b39-dc64ceb26858"></script>
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@picocss/pico@2/css/pico.min.css">
 
 </head>
+
 <body>
-<div class="principal">
+<main class="container">
+
+
 <h3>Resultados en base a tu situacion financiera</h3>
-</div>
 <br><br>
 <p>Para poder alcanzar tu meta, maximizando tus ahorros,</p>
 <p>necesitarás ahorrar durante aproximadamente {{years_to_afford}} años y {{months_to_afford}} meses.</p>
@@ -24,14 +29,14 @@
 {% endif %}
 <br><br>
 
-<p class="links"><a href="https://shorturl.at/1s1rZ">Por favor, cuando pruebes todas nuestras páginas, déjanos tu opinión aqui.</a></p>
+<a href="https://shorturl.at/1s1rZ" role="button">Por favor, cuando pruebes todas nuestras páginas, déjanos tu opinión aqui.</a>
 <br><br>
 
-<p class="links"><a href="/principal">Haz clic aquí para volver</a></p>
+<a href="/principal" role="button">Haz clic aquí para volver</a>
 <br><br>
-<p class="links"><a href="/">Haz clic aquí para ir al inicio</a></p>
+<a href="/" role="button">Haz clic aquí para ir al inicio</a>
 
+</main>
 </body>
 
 </html>
-
